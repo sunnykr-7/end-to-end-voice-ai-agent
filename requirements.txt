@@ -12,5 +12,4 @@ python
 
 bgjy
 -
-vmdvmdfovmed 
-s
+vmdvmdfos
