@@ -49,10 +49,9 @@ https://drive.google.com/drive/u/1/folders/1twoSjvCeTvPjExt0ONvFmO3uBtu7SgTD
 
 ```bash
 
+fbkkkddknflgnlg
 
-
-
-- gh
+jihrtihi
 
 pip install -r requirements.txt
 streamlit run app.py
